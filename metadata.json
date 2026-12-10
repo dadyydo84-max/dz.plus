@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Abd+— متجر الاشتراكات الرقمية",
+  "description": "منصة احترافية لبيع اشتراكات Snap Plus و Prime Video في الجزائر مع قنوات خاصة لكل عميل، طلب مباشر عبر واتساب، ولوحة تحكم متكاملة للطلبات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
